@@ -1,0 +1,7 @@
+@import "tailwindcss";
+/* Add any additional custom styles here */
+#root {
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: left;
+}
