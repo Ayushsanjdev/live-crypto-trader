@@ -1,16 +1,27 @@
-# React + Vite
+## Crypto Trader mini app
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+##### Used: React, vite, Tailwindcss, chartjs and websocker of binance for live price updates.
 
-Currently, two official plugins are available:
+*Run: Npm i && npm run dev and go to the localhost as shown.*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+###### Core features:
+- Real-time WebSocket Connection - Connects to Binance WS API for live price updates
+- Responsive Dashboard - Works on mobile and desktop with clean UI
+- Buy/Sell Interface - Full validation and instant feedback
+- Transaction History - Stored in localStorage with timestamps
+- Portfolio Tracking - Shows cash balance, holdings, and total value
+- Multiple Coins - BTC, ETH, BNB, SOL, ADA with live prices
 
-## React Compiler
+###### Optional features:
+- Interactive Price Charts - Real-time chart using Recharts library showing last 20 price points
+- Prce Notifications - Alerts when any coin moves ±2% with auto-dismiss notifications
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+###### Features Breakdown:
+- Live price updates with 24h change percentage
+- Click coins to select and view detailed charts
+- Real-time chart with 20 data points
+- Buy/Sell with balance validation
+- Holdings display with current values
+- Transaction history with timestamps
+- Price movement notifications
+- All data persists in browser localStorage
